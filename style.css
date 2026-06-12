@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Open Sans',sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.8;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#004e92,#000428);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-family:'Merriweather',serif;
+    font-size:3rem;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+/* Navigation */
+
+nav{
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:0 15px;
+}
+
+nav a{
+    display:block;
+    padding:18px;
+    text-decoration:none;
+    color:#004e92;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#fff;
+    background:#004e92;
+    border-radius:6px;
+}
+
+/* Layout */
+
+main{
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    padding:0 20px;
+}
+
+/* Articles */
+
+article{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+}
+
+article h2{
+    font-family:'Merriweather',serif;
+    color:#004e92;
+    margin-bottom:15px;
+}
+
+article p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+article ul{
+    margin-left:20px;
+}
+
+article li{
+    margin-bottom:10px;
+}
+
+article a{
+    display:inline-block;
+    margin-top:15px;
+    color:#004e92;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+article a:hover{
+    text-decoration:underline;
+}
+
+/* Sidebar */
+
+aside{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    height:fit-content;
+}
+
+aside h3{
+    font-family:'Merriweather',serif;
+    color:#004e92;
+    margin-bottom:15px;
+}
+
+aside ul{
+    list-style:square;
+    margin-left:20px;
+}
+
+aside li{
+    margin-bottom:12px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#000428;
+    color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    main{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:2.2rem;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+}
